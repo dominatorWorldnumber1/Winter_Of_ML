@@ -1,0 +1,10 @@
+digraph {
+	1821060347024 [label="Data = 8.0 , Gradient = 0" shape=box]
+	1819393251344 [label="Data = 6.0 , Gradient = 0" shape=box]
+	1819393251984 [label="Data = 3.0 , Gradient = 0" shape=box]
+	1819393208208 [label="Data = 2.0 , Gradient = 0" shape=box]
+	1819393208208 -> 1819393251344
+	1819393251984 -> 1819393251344
+	1819393251344 -> 1821060347024
+	1819393208208 -> 1821060347024
+}
